@@ -1,14 +1,27 @@
-<!DOCTYPE html>
-<html dir="ltr" lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=5.0" />
-    <title>Stencil Component Starter</title>
+<!-- 0.0.1 版本锁定 -->
+<body style="margin:0;height:100vh;overflow:hidden;">
+  <div style="max-width:1200px;margin:0 auto;padding:0 16px;
+              display:flex;flex-direction:column;height:100vh;">
 
-    <script type="module" src="/build/layui-vue-layout.esm.js"></script>
-    <script nomodule src="/build/layui-vue-layout.js"></script>
-  </head>
-  <body>
-    <my-component first="Stencil" middle="'Don't call me a framework'" last="JS"></my-component>
-  </body>
-</html>
+    <!-- Header -->
+    <lay-header style="flex-shrink:0;max-height:150px;overflow:auto;background:#bbb;">
+      Header content
+    </lay-header>
+
+    <!-- Center -->
+    <div class="center" style="flex:1;display:flex;overflow:hidden;">
+      <div class="scroll-box" style="flex:1;display:flex;overflow:auto;">
+        <lay-main style="flex:1;min-width:0;">Main content</lay-main>
+        <lay-side style="width:200px;flex-shrink:0;">Sidebar content</lay-side>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <lay-footer style="height:3px;flex-shrink:0;background:#bbb;">
+      Footer content
+    </lay-footer>
+
+  </div>
+
+  <script type="module" src="/build/s-layout.esm.js"></script>
+</body>

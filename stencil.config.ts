@@ -1,7 +1,7 @@
 import { Config } from '@stencil/core';
 
 export const config: Config = {
-  namespace: 'layui-vue-layout',
+  namespace: "s-layout",
   outputTargets: [
     {
       type: 'dist',

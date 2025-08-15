@@ -6,56 +6,110 @@
  */
 import { HTMLStencilElement, JSXBase } from "@stencil/core/internal";
 export namespace Components {
-    interface MyComponent {
-        /**
-          * The first name
-         */
-        "first": string;
-        /**
-          * The last name
-         */
-        "last": string;
-        /**
-          * The middle name
-         */
-        "middle": string;
+    interface LayCol {
+    }
+    interface LayFooter {
+    }
+    interface LayHeader {
+    }
+    interface LayLayout {
+    }
+    interface LayMain {
+    }
+    interface LayRow {
+    }
+    interface LaySide {
     }
 }
 declare global {
-    interface HTMLMyComponentElement extends Components.MyComponent, HTMLStencilElement {
+    interface HTMLLayColElement extends Components.LayCol, HTMLStencilElement {
     }
-    var HTMLMyComponentElement: {
-        prototype: HTMLMyComponentElement;
-        new (): HTMLMyComponentElement;
+    var HTMLLayColElement: {
+        prototype: HTMLLayColElement;
+        new (): HTMLLayColElement;
+    };
+    interface HTMLLayFooterElement extends Components.LayFooter, HTMLStencilElement {
+    }
+    var HTMLLayFooterElement: {
+        prototype: HTMLLayFooterElement;
+        new (): HTMLLayFooterElement;
+    };
+    interface HTMLLayHeaderElement extends Components.LayHeader, HTMLStencilElement {
+    }
+    var HTMLLayHeaderElement: {
+        prototype: HTMLLayHeaderElement;
+        new (): HTMLLayHeaderElement;
+    };
+    interface HTMLLayLayoutElement extends Components.LayLayout, HTMLStencilElement {
+    }
+    var HTMLLayLayoutElement: {
+        prototype: HTMLLayLayoutElement;
+        new (): HTMLLayLayoutElement;
+    };
+    interface HTMLLayMainElement extends Components.LayMain, HTMLStencilElement {
+    }
+    var HTMLLayMainElement: {
+        prototype: HTMLLayMainElement;
+        new (): HTMLLayMainElement;
+    };
+    interface HTMLLayRowElement extends Components.LayRow, HTMLStencilElement {
+    }
+    var HTMLLayRowElement: {
+        prototype: HTMLLayRowElement;
+        new (): HTMLLayRowElement;
+    };
+    interface HTMLLaySideElement extends Components.LaySide, HTMLStencilElement {
+    }
+    var HTMLLaySideElement: {
+        prototype: HTMLLaySideElement;
+        new (): HTMLLaySideElement;
     };
     interface HTMLElementTagNameMap {
-        "my-component": HTMLMyComponentElement;
+        "lay-col": HTMLLayColElement;
+        "lay-footer": HTMLLayFooterElement;
+        "lay-header": HTMLLayHeaderElement;
+        "lay-layout": HTMLLayLayoutElement;
+        "lay-main": HTMLLayMainElement;
+        "lay-row": HTMLLayRowElement;
+        "lay-side": HTMLLaySideElement;
     }
 }
 declare namespace LocalJSX {
-    interface MyComponent {
-        /**
-          * The first name
-         */
-        "first"?: string;
-        /**
-          * The last name
-         */
-        "last"?: string;
-        /**
-          * The middle name
-         */
-        "middle"?: string;
+    interface LayCol {
+    }
+    interface LayFooter {
+    }
+    interface LayHeader {
+    }
+    interface LayLayout {
+    }
+    interface LayMain {
+    }
+    interface LayRow {
+    }
+    interface LaySide {
     }
     interface IntrinsicElements {
-        "my-component": MyComponent;
+        "lay-col": LayCol;
+        "lay-footer": LayFooter;
+        "lay-header": LayHeader;
+        "lay-layout": LayLayout;
+        "lay-main": LayMain;
+        "lay-row": LayRow;
+        "lay-side": LaySide;
     }
 }
 export { LocalJSX as JSX };
 declare module "@stencil/core" {
     export namespace JSX {
         interface IntrinsicElements {
-            "my-component": LocalJSX.MyComponent & JSXBase.HTMLAttributes<HTMLMyComponentElement>;
+            "lay-col": LocalJSX.LayCol & JSXBase.HTMLAttributes<HTMLLayColElement>;
+            "lay-footer": LocalJSX.LayFooter & JSXBase.HTMLAttributes<HTMLLayFooterElement>;
+            "lay-header": LocalJSX.LayHeader & JSXBase.HTMLAttributes<HTMLLayHeaderElement>;
+            "lay-layout": LocalJSX.LayLayout & JSXBase.HTMLAttributes<HTMLLayLayoutElement>;
+            "lay-main": LocalJSX.LayMain & JSXBase.HTMLAttributes<HTMLLayMainElement>;
+            "lay-row": LocalJSX.LayRow & JSXBase.HTMLAttributes<HTMLLayRowElement>;
+            "lay-side": LocalJSX.LaySide & JSXBase.HTMLAttributes<HTMLLaySideElement>;
         }
     }
 }
